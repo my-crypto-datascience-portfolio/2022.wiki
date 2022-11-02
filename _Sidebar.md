@@ -1,3 +1,4 @@
 - [**Энергетический StableCoin**](https://github.com/my-crypto-datascience-portfolio/2022/wiki/EnergyStableCoin/)
 - [**Кастомизация браузера Brave**](https://github.com/my-crypto-datascience-portfolio/2022/wiki/BraveBrowserCustomization/)
 - [**Распределение NFT для META**](https://github.com/my-crypto-datascience-portfolio/2022/wiki/NFTTokenForMeta/)
+- [**NFT-маркетинг**](https://github.com/my-crypto-datascience-portfolio/2022/wiki/NFTMarketing/)
